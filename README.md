@@ -21,7 +21,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Yash-Karakoti/customer_behavior.git
+   git clone https://github.com/ZincChloride-cyber/End-To-End-Data-Analytics-With-DashBoard
    ```
 2. **analysis.ipynb notebook**
 

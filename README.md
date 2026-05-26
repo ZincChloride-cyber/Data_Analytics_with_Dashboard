@@ -21,7 +21,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ZincChloride-cyber/End-To-End-Data-Analytics-With-DashBoard
+   https://github.com/ZincChloride-cyber/Data_Analytics_with_Dashboard
    ```
 2. **analysis.ipynb notebook**
 
